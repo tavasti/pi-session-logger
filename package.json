@@ -1,0 +1,19 @@
+{
+  "name": "pi-session-logger",
+  "version": "1.0.0",
+  "description": "Lightweight session activity logger for Pi — captures prompts, thinking, and tool calls as structured markdown",
+  "main": "extensions/session-logger.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "pi-extension",
+    "pi-coding-agent",
+    "session-logging"
+  ],
+  "author": "Qwen3.6-27B + pi.dev",
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.80.0"
+  }
+}
